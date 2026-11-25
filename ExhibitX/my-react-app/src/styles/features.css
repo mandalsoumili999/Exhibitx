@@ -1,0 +1,134 @@
+/* Styles for individual features. All classes start with "x-" (see theme.css for tokens). */
+
+/* ---------- 3D viewer ---------- */
+.x-viewer { position: relative; width: 100%; border-radius: var(--x-radius); overflow: hidden; border: 1px solid var(--x-line); background: radial-gradient(80% 80% at 50% 30%, #1b2336, #0a0d15 80%); }
+.x-viewer.full { position: fixed; inset: 0; z-index: 400; height: 100vh !important; border-radius: 0; border: 0; }
+.x-viewer model-viewer { display: block; }
+.x-viewer-bar { position: absolute; right: 0.8rem; bottom: 0.8rem; display: flex; gap: 0.5rem; align-items: center; z-index: 5; flex-wrap: wrap; justify-content: flex-end; }
+.x-viewer-tip { position: absolute; left: 0.9rem; bottom: 0.9rem; color: var(--x-muted); z-index: 4; pointer-events: none; }
+.x-viewer-load { position: absolute; inset: 0; z-index: 6; display: grid; place-content: center; justify-items: center; gap: 0.7rem; background: rgba(9, 12, 19, 0.75); text-align: center; }
+.x-viewer-load .x-progress { width: min(16rem, 70vw); }
+.x-viewer-fail, .x-viewer-empty { display: grid; place-items: center; }
+.x-viewer-poster { position: absolute; inset: 0; background-size: cover; background-position: center; filter: brightness(0.35); }
+.x-viewer-msg { position: relative; max-width: min(34rem, 90%); z-index: 2; background: var(--x-bg2); }
+.x-viewer-note { position: absolute; left: 0.8rem; right: 0.8rem; top: 0.8rem; z-index: 8; }
+
+/* Hotspots (positioned by model-viewer) */
+.x-hs { display: flex; align-items: center; gap: 0.4rem; background: none; border: 0; padding: 0; cursor: pointer; min-width: 44px; min-height: 44px; transition: opacity 0.25s; }
+.x-hs:not([visible]) { opacity: 0; pointer-events: none; }
+.x-hs-dot { width: 22px; height: 22px; border-radius: 50%; background: var(--x-gold); border: 3px solid #fff; box-shadow: 0 0 0 4px rgba(197, 160, 89, 0.45), 0 2px 8px rgba(0, 0, 0, 0.6); animation: x-pulse 2s infinite; }
+.x-hs.active .x-hs-dot { background: #fff; border-color: var(--x-gold); }
+.x-hs-label { background: rgba(9, 12, 19, 0.92); color: var(--x-ivory); border: 1px solid var(--x-line); padding: 0.2rem 0.6rem; border-radius: 8px; font-size: 0.78rem; white-space: nowrap; }
+@keyframes x-pulse { 50% { box-shadow: 0 0 0 9px rgba(197, 160, 89, 0.12), 0 2px 8px rgba(0, 0, 0, 0.6); } }
+.x-hs-panel { position: absolute; z-index: 9; left: 0.8rem; top: 0.8rem; width: min(22rem, calc(100% - 1.6rem)); background: rgba(9, 12, 19, 0.94); border: 1px solid var(--x-gold); border-radius: 14px; padding: 0.9rem 1rem; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6); font-size: 0.95rem; }
+.x-hs-text { font-family: var(--x-body); font-size: 1.15rem; }
+
+/* ---------- Facts ---------- */
+.x-facts { display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: 0.6rem; margin-top: 0.6rem; }
+.x-facts div { background: var(--x-panel); border: 1px solid var(--x-line2); border-radius: 12px; padding: 0.6rem 0.8rem; }
+.x-facts dt { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--x-gold); }
+.x-facts dd { margin: 0.1rem 0 0; font-weight: 600; }
+
+/* ---------- Narration captions ---------- */
+.x-captions { background: rgba(0, 0, 0, 0.25); border-radius: 12px; padding: 0.9rem 1rem; max-height: 14rem; overflow: auto; }
+.x-nar-on { background: rgba(197, 160, 89, 0.2); border-radius: 4px; }
+.x-nar-on mark { background: var(--x-gold); color: #1a1208; border-radius: 3px; padding: 0 2px; }
+html[data-contrast='high'] .x-nar-on { background: #333; }
+
+/* ---------- Chat ---------- */
+.x-chat { display: flex; flex-direction: column; background: var(--x-panel); border: 1px solid var(--x-line); border-radius: var(--x-radius); padding: 1rem; }
+.x-chat-log { display: flex; flex-direction: column; gap: 0.7rem; min-height: 16rem; max-height: 55vh; overflow-y: auto; padding-right: 0.3rem; }
+.x-msg { max-width: 85%; padding: 0.7rem 0.95rem; border-radius: 16px; font-size: 1rem; display: grid; gap: 0.3rem; }
+.x-msg.bot { align-self: flex-start; background: var(--x-bg3); border: 1px solid var(--x-line2); border-bottom-left-radius: 4px; }
+.x-msg.me { align-self: flex-end; background: linear-gradient(180deg, var(--x-gold2), var(--x-gold3)); color: #1a1208; border-bottom-right-radius: 4px; }
+.x-msg .x-status { justify-self: start; }
+.x-typing { display: inline-flex; gap: 4px; padding: 0.2rem 0; }
+.x-typing i { width: 8px; height: 8px; border-radius: 50%; background: var(--x-gold); animation: x-bounce 1.2s infinite; }
+.x-typing i:nth-child(2) { animation-delay: 0.15s; } .x-typing i:nth-child(3) { animation-delay: 0.3s; }
+@keyframes x-bounce { 0%, 60%, 100% { transform: translateY(0); opacity: 0.5; } 30% { transform: translateY(-6px); opacity: 1; } }
+.x-chat-in { display: flex; gap: 0.6rem; align-items: flex-end; }
+.x-chat-in .x-textarea { min-height: 3.2rem; }
+.x-column { display: flex; flex-direction: column; gap: 0.4rem; }
+
+/* ---------- Timeline ---------- */
+.x-dot { width: 0.6rem; height: 0.6rem; border-radius: 50%; display: inline-block; }
+.x-scrub { display: flex; align-items: center; gap: 0.8rem; margin-bottom: 1rem; }
+.x-scrub input[type='range'] { width: 100%; accent-color: var(--x-gold); }
+.x-tl { position: relative; padding-left: 1.6rem; border-left: 2px solid var(--x-line); margin-left: 0.5rem; display: grid; gap: 0.7rem; }
+.x-tl-item { position: relative; }
+.x-tl-dot { position: absolute; left: -2.15rem; top: 1rem; width: 14px; height: 14px; border-radius: 50%; border: 3px solid var(--x-bg); }
+.x-tl-head { width: 100%; text-align: left; display: flex; flex-wrap: wrap; gap: 0.3rem 0.8rem; align-items: center; background: var(--x-panel); border: 1px solid var(--x-line2); border-radius: 12px; padding: 0.7rem 0.9rem; color: var(--x-text); cursor: pointer; min-height: 48px; font: inherit; }
+.x-tl-item.open .x-tl-head { border-color: var(--x-gold); }
+.x-tl-year { font: 700 0.8rem var(--x-serif); color: var(--x-gold2); letter-spacing: 0.06em; min-width: 8.5rem; }
+.x-tl-title { font-weight: 600; flex: 1 1 12rem; }
+.x-tl-type { font-size: 0.74rem; }
+.x-tl-body { padding: 0.8rem 0.9rem 0.3rem; display: grid; gap: 0.7rem; justify-items: start; }
+.x-civ { position: relative; height: 190px; margin: 1rem 0 2.2rem; background: repeating-linear-gradient(90deg, transparent 0 calc(25% - 1px), var(--x-line2) calc(25% - 1px) 25%); }
+.x-civ-bar { position: absolute; height: 24px; line-height: 24px; padding: 0 0.5rem; background: linear-gradient(90deg, var(--x-gold3), var(--x-gold)); color: #1a1208; font-size: 0.72rem; font-weight: 700; border-radius: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 1.2rem; }
+.x-civ-axis { position: absolute; left: 0; right: 0; bottom: -1.6rem; display: flex; justify-content: space-between; font-size: 0.72rem; color: var(--x-muted); }
+
+/* ---------- Image compare ---------- */
+.x-cmp { margin: 0; }
+.x-cmp-stage { position: relative; aspect-ratio: 16 / 10; border-radius: var(--x-radius); overflow: hidden; border: 1px solid var(--x-line); background: #000; }
+.x-cmp-stage img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.x-cmp-then { position: absolute; inset: 0; }
+.x-cmp-l { position: absolute; left: 0.7rem; top: 0.7rem; background: rgba(0, 0, 0, 0.7); }
+.x-cmp-r { position: absolute; right: 0.7rem; top: 0.7rem; background: rgba(0, 0, 0, 0.7); }
+.x-cmp-bar { position: absolute; top: 0; bottom: 0; width: 3px; background: var(--x-gold2); transform: translateX(-1.5px); pointer-events: none; }
+.x-cmp-bar i { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 34px; height: 34px; border-radius: 50%; background: var(--x-gold); color: #1a1208; display: grid; place-items: center; font-style: normal; }
+.x-cmp-range { width: 100%; margin-top: 0.6rem; accent-color: var(--x-gold); height: 28px; }
+
+/* ---------- Quiz / options ---------- */
+.x-opts { display: grid; gap: 0.6rem; }
+.x-opt { text-align: left; min-height: 48px; padding: 0.7rem 1rem; border-radius: 12px; border: 1px solid var(--x-line2); background: var(--x-bg3); color: var(--x-text); font: inherit; font-size: 1rem; cursor: pointer; }
+.x-opt:hover:not([disabled]) { border-color: var(--x-gold); }
+.x-opt.right { border-color: var(--x-ok); background: rgba(127, 209, 168, 0.16); }
+.x-opt.wrong { border-color: var(--x-bad); background: rgba(239, 143, 134, 0.14); }
+.x-opt[disabled] { cursor: default; }
+.x-table { width: 100%; border-collapse: collapse; background: var(--x-panel); border-radius: 12px; overflow: hidden; }
+.x-table th, .x-table td { padding: 0.65rem 0.9rem; text-align: left; border-bottom: 1px solid var(--x-line2); }
+.x-table th { font: 700 0.75rem var(--x-serif); letter-spacing: 0.1em; text-transform: uppercase; color: var(--x-gold); }
+
+/* ---------- Passport stamps ---------- */
+.x-stamp { display: grid; justify-items: center; text-align: center; gap: 0.3rem; padding: 1rem 0.6rem; border: 2px dashed var(--x-line2); border-radius: 16px; color: var(--x-muted); }
+.x-stamp.on { border: 2px solid var(--x-gold); color: var(--x-text); background: rgba(197, 160, 89, 0.08); transform: rotate(-1.5deg); }
+.x-stamp-ring { width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center; border: 3px double currentColor; font: 700 1.6rem var(--x-serif); color: var(--x-muted); }
+.x-stamp.on .x-stamp-ring { color: var(--x-gold2); }
+.x-stamp b { font: 700 0.9rem var(--x-serif); color: var(--x-ivory); }
+
+/* ---------- Scanner ---------- */
+.x-scan { position: relative; max-width: 34rem; border-radius: var(--x-radius); overflow: hidden; border: 1px solid var(--x-line); background: #000; aspect-ratio: 4 / 3; }
+.x-scan video { width: 100%; height: 100%; object-fit: cover; }
+.x-scan-frame { position: absolute; inset: 18%; border: 3px solid var(--x-gold2); border-radius: 18px; box-shadow: 0 0 0 999px rgba(0, 0, 0, 0.45); }
+
+/* ---------- QR sheet ---------- */
+.x-qrgrid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); }
+.x-qrcard { display: grid; justify-items: center; text-align: center; gap: 0.3rem; background: #fff; color: #111; border-radius: 14px; padding: 1rem; break-inside: avoid; }
+.x-qrcard img { width: 100%; max-width: 190px; }
+.x-qrcard b { font-family: var(--x-serif); }
+.x-qrcard a { color: #1a4fd6 !important; }
+@media print { .x-qrgrid { grid-template-columns: repeat(3, 1fr); } .x-qrcard { border: 1px solid #999; } }
+
+/* ---------- Map ---------- */
+.x-mapwrap { height: 30rem; border-radius: var(--x-radius); overflow: hidden; border: 1px solid var(--x-line); position: relative; z-index: 0; }
+.x-mapwrap .leaflet-container { background: #0e131d; font-family: var(--x-ui); }
+.x-pin span { display: block; width: 26px; height: 26px; background: var(--x-gold); border: 3px solid #fff; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); box-shadow: 0 3px 8px rgba(0, 0, 0, 0.5); }
+.x-pin.num span { transform: none; border-radius: 50%; display: grid; place-items: center; color: #1a1208; font: 800 0.85rem var(--x-ui); }
+.leaflet-popup-content a { color: #8a5c00; font-weight: 600; }
+
+/* ---------- Panorama ---------- */
+.x-pano { width: 100%; height: 62vh; border-radius: var(--x-radius); overflow: hidden; border: 1px solid var(--x-line); background: #000; }
+
+/* ---------- A-Frame ---------- */
+.x-aframe { position: relative; border-radius: var(--x-radius); overflow: hidden; border: 1px solid var(--x-line); }
+.x-aframe a-scene { height: 100% !important; }
+.x-aframe-tip { position: absolute; left: 0.8rem; bottom: 0.6rem; z-index: 3; pointer-events: none; }
+
+/* ---------- Analytics bars ---------- */
+.x-hbars { display: grid; gap: 0.5rem; margin-top: 0.6rem; }
+.x-hbars li { display: grid; grid-template-columns: minmax(7rem, 10rem) 1fr 3rem; gap: 0.6rem; align-items: center; font-size: 0.9rem; }
+.x-hbar-t { height: 12px; background: var(--x-line2); border-radius: 99px; overflow: hidden; }
+.x-hbar-t i { display: block; height: 100%; background: linear-gradient(90deg, var(--x-gold3), var(--x-gold2)); }
+.x-hbars b { text-align: right; }
+
+code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.85em; background: rgba(255, 255, 255, 0.08); padding: 0.05rem 0.35rem; border-radius: 5px; word-break: break-all; }

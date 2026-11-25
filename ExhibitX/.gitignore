@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.vercel/
+coverage/
+# server runtime data (never commit visitor data, scores or uploaded files)
+server/data/db/
+server/uploads/

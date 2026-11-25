@@ -1,0 +1,35 @@
+# Render Blueprint (FREE plan): Dashboard > New > Blueprint > pick your GitHub repo.
+# Values marked "sync: false" are asked for during setup. They are never stored in GitHub.
+#
+# FREE PLAN LIMITS (honest summary):
+#  * No persistent disk. JSON files are erased whenever the service sleeps/restarts/redeploys, so leaderboard, analytics and
+#    admin changes would vanish. To keep them for free, set MONGODB_URI (MongoDB Atlas free M0). See DEPLOYMENT.md section 4.
+#  * The service sleeps after about 15 minutes without visitors; the first request afterwards takes up to about a minute.
+services:
+  - type: web
+    name: exhibitx-api
+    runtime: node
+    rootDir: server
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: AI_PROVIDER
+        value: gemini
+      - key: GEMINI_MODEL
+        value: gemini-3.8-flash
+      - key: CLIENT_ORIGIN
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ADMIN_USERNAME
+        sync: false
+      - key: ADMIN_PASSWORD_HASH
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: MONGODB_URI
+        sync: false

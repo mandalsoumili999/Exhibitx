@@ -1,0 +1,902 @@
+{
+ "places": [
+  {
+   "slug": "taj-mahal",
+   "name": "Taj Mahal",
+   "location": "Agra, Uttar Pradesh",
+   "era": "1632–1653 CE · Mughal Empire",
+   "blurb": "A white marble mausoleum on the banks of the Yamuna, built by Emperor Shah Jahan in memory of Mumtaz Mahal. It is celebrated for its perfect symmetry and delicate inlay work.",
+   "facts": [
+    [
+     "Built by",
+     "Shah Jahan"
+    ],
+    [
+     "Height",
+     "About 73 m"
+    ],
+    [
+     "Material",
+     "White marble"
+    ],
+    [
+     "UNESCO",
+     "World Heritage, 1983"
+    ]
+   ],
+   "country": "India",
+   "city": "Agra",
+   "category": "Mausoleum",
+   "unesco": 1983
+  },
+  {
+   "slug": "qutub-minar",
+   "name": "Qutub Minar",
+   "location": "Mehrauli, New Delhi",
+   "era": "Late 12th century · Delhi Sultanate",
+   "blurb": "The world’s tallest brick minaret, begun by Qutb ud-Din Aibak and completed by his successors. Five storeys of fluted and star-shaped sections rise above Delhi.",
+   "facts": [
+    [
+     "Begun by",
+     "Qutb ud-Din Aibak"
+    ],
+    [
+     "Height",
+     "72.5 m"
+    ],
+    [
+     "Storeys",
+     "Five"
+    ],
+    [
+     "UNESCO",
+     "World Heritage, 1993"
+    ]
+   ],
+   "country": "India",
+   "city": "Delhi",
+   "category": "Minaret",
+   "unesco": 1993
+  },
+  {
+   "slug": "red-fort",
+   "name": "Red Fort",
+   "location": "Old Delhi",
+   "era": "1638–1648 CE · Mughal Empire",
+   "blurb": "The red sandstone palace-fortress of Shah Jahan’s capital, Shahjahanabad. Its walls run for roughly 2.4 km, and the Prime Minister raises the national flag here every Independence Day.",
+   "facts": [
+    [
+     "Built by",
+     "Shah Jahan"
+    ],
+    [
+     "Walls",
+     "About 2.4 km"
+    ],
+    [
+     "Material",
+     "Red sandstone"
+    ],
+    [
+     "UNESCO",
+     "World Heritage, 2007"
+    ]
+   ],
+   "country": "India",
+   "city": "Delhi",
+   "category": "Fort and palace",
+   "unesco": 2007
+  },
+  {
+   "slug": "konark-sun-temple",
+   "name": "Konark Sun Temple",
+   "location": "Konark, Odisha",
+   "era": "13th century CE · Eastern Ganga dynasty",
+   "blurb": "A temple designed as the colossal chariot of the Sun god, with 24 intricately carved stone wheels and a row of galloping horses. It was built under King Narasimhadeva I.",
+   "facts": [
+    [
+     "Built by",
+     "Narasimhadeva I"
+    ],
+    [
+     "Wheels",
+     "24"
+    ],
+    [
+     "Dedicated to",
+     "Surya, the Sun god"
+    ],
+    [
+     "UNESCO",
+     "World Heritage, 1984"
+    ]
+   ],
+   "country": "India",
+   "city": "Konark",
+   "category": "Temple",
+   "unesco": 1984
+  },
+  {
+   "slug": "great-pyramid",
+   "name": "Great Pyramid of Giza",
+   "location": "Giza, Egypt",
+   "era": "c. 2560 BCE · Fourth Dynasty",
+   "blurb": "Built for Pharaoh Khufu, this is the oldest and largest of the Giza pyramids and the only one of the Seven Wonders of the Ancient World still standing.",
+   "facts": [
+    [
+     "Built for",
+     "Pharaoh Khufu"
+    ],
+    [
+     "Original height",
+     "About 146.6 m"
+    ],
+    [
+     "Material",
+     "Limestone and granite"
+    ],
+    [
+     "UNESCO",
+     "World Heritage, 1979"
+    ]
+   ],
+   "country": "Egypt",
+   "city": "Giza",
+   "category": "Pyramid",
+   "unesco": 1979
+  },
+  {
+   "slug": "great-sphinx",
+   "name": "Great Sphinx",
+   "location": "Giza, Egypt",
+   "era": "c. 2500 BCE · Old Kingdom",
+   "blurb": "A lion with a human head, carved from the natural limestone bedrock and usually attributed to the reign of Pharaoh Khafre. It guards the Giza plateau.",
+   "facts": [
+    [
+     "Attributed to",
+     "Pharaoh Khafre"
+    ],
+    [
+     "Length",
+     "About 73 m"
+    ],
+    [
+     "Height",
+     "About 20 m"
+    ],
+    [
+     "UNESCO",
+     "World Heritage, 1979"
+    ]
+   ],
+   "country": "Egypt",
+   "city": "Giza",
+   "category": "Monumental sculpture",
+   "unesco": 1979
+  },
+  {
+   "slug": "luxor-temple",
+   "name": "Luxor Temple",
+   "location": "Luxor (ancient Thebes)",
+   "era": "c. 1400 BCE · New Kingdom",
+   "blurb": "Founded under Amenhotep III and extended by Ramesses II, this temple was dedicated to Amun, Mut and Khonsu. An avenue of sphinxes once linked it to Karnak.",
+   "facts": [
+    [
+     "Founded by",
+     "Amenhotep III"
+    ],
+    [
+     "Extended by",
+     "Ramesses II"
+    ],
+    [
+     "Dedicated to",
+     "Amun, Mut and Khonsu"
+    ],
+    [
+     "UNESCO",
+     "Ancient Thebes, 1979"
+    ]
+   ],
+   "country": "Egypt",
+   "city": "Luxor",
+   "category": "Temple",
+   "unesco": 1979
+  },
+  {
+   "slug": "abu-simbel",
+   "name": "Abu Simbel",
+   "location": "Aswan region, southern Egypt",
+   "era": "c. 1264 BCE · Ramesses II",
+   "blurb": "Two rock-cut temples guarded by four colossal statues of Ramesses II. In the 1960s the whole complex was cut apart and moved to higher ground to save it from the rising waters of Lake Nasser.",
+   "facts": [
+    [
+     "Built by",
+     "Ramesses II"
+    ],
+    [
+     "Statues",
+     "Four, about 20 m tall"
+    ],
+    [
+     "Moved",
+     "1960s, to higher ground"
+    ],
+    [
+     "UNESCO",
+     "Nubian Monuments, 1979"
+    ]
+   ],
+   "country": "Egypt",
+   "city": "Abu Simbel",
+   "category": "Rock-cut temple",
+   "unesco": 1979
+  },
+  {
+   "slug": "colosseum",
+   "name": "The Colosseum",
+   "location": "Rome, Italy",
+   "era": "70–80 CE · Flavian dynasty",
+   "blurb": "The largest amphitheatre of the Roman world, begun under Emperor Vespasian and opened under Titus. It hosted gladiator contests and public spectacles for crowds of around 50,000.",
+   "facts": [
+    [
+     "Begun by",
+     "Vespasian"
+    ],
+    [
+     "Opened under",
+     "Titus, 80 CE"
+    ],
+    [
+     "Capacity",
+     "Around 50,000"
+    ],
+    [
+     "UNESCO",
+     "Historic Centre of Rome, 1980"
+    ]
+   ],
+   "country": "Italy",
+   "city": "Rome",
+   "category": "Amphitheatre",
+   "unesco": 1980
+  },
+  {
+   "slug": "pantheon",
+   "name": "The Pantheon",
+   "location": "Rome, Italy",
+   "era": "c. 126 CE · Emperor Hadrian",
+   "blurb": "A temple to all the gods, rebuilt under Hadrian. Its dome, 43.3 m across, is still the largest unreinforced concrete dome in the world, lit by a single open oculus.",
+   "facts": [
+    [
+     "Rebuilt by",
+     "Hadrian"
+    ],
+    [
+     "Dome span",
+     "43.3 m"
+    ],
+    [
+     "Oculus",
+     "About 8.2 m wide"
+    ],
+    [
+     "UNESCO",
+     "Historic Centre of Rome, 1980"
+    ]
+   ],
+   "country": "Italy",
+   "city": "Rome",
+   "category": "Temple",
+   "unesco": 1980
+  },
+  {
+   "slug": "roman-forum",
+   "name": "Roman Forum",
+   "location": "Rome, Italy",
+   "era": "Centre of Roman public life for centuries",
+   "blurb": "The heart of ancient Rome, where citizens gathered for elections, trials, religious ceremonies and triumphal processions, surrounded by temples and basilicas.",
+   "facts": [
+    [
+     "Used for",
+     "Politics, law and ceremony"
+    ],
+    [
+     "Along",
+     "The Via Sacra"
+    ],
+    [
+     "Era",
+     "Republic and Empire"
+    ],
+    [
+     "UNESCO",
+     "Historic Centre of Rome, 1980"
+    ]
+   ],
+   "country": "Italy",
+   "city": "Rome",
+   "category": "Civic centre",
+   "unesco": 1980
+  },
+  {
+   "slug": "arch-of-constantine",
+   "name": "Arch of Constantine",
+   "location": "Rome, Italy",
+   "era": "315 CE · Late Empire",
+   "blurb": "A triumphal arch dedicated in 315 CE to celebrate Constantine’s victory over Maxentius at the Milvian Bridge in 312 CE. It reuses sculpture from earlier imperial monuments.",
+   "facts": [
+    [
+     "Dedicated",
+     "315 CE"
+    ],
+    [
+     "Height",
+     "About 21 m"
+    ],
+    [
+     "Width",
+     "About 25.9 m"
+    ],
+    [
+     "UNESCO",
+     "Historic Centre of Rome, 1980"
+    ]
+   ],
+   "country": "Italy",
+   "city": "Rome",
+   "category": "Triumphal arch",
+   "unesco": 1980
+  }
+ ],
+ "timeline": {
+  "taj-mahal": {
+   "then": "Completed around 1653 as a complex: the mausoleum, a mosque, a guest house, a great gateway and a formal garden beside the Yamuna.",
+   "now": "A UNESCO World Heritage Site looked after by the Archaeological Survey of India, with pollution controls around it.",
+   "events": [
+    {
+     "year": 1631,
+     "label": "1631 CE",
+     "type": "event",
+     "title": "Mumtaz Mahal dies",
+     "text": "The death of Shah Jahan’s wife Mumtaz Mahal is the reason the mausoleum was commissioned."
+    },
+    {
+     "year": 1632,
+     "label": "c. 1632 CE",
+     "type": "construction",
+     "approx": true,
+     "title": "Construction begins",
+     "text": "Work starts on the mausoleum at Agra. Some sources give 1631 or 1632."
+    },
+    {
+     "year": 1643,
+     "label": "c. 1643 CE",
+     "type": "construction",
+     "approx": true,
+     "title": "Main mausoleum finished",
+     "text": "The tomb itself is generally dated to about 1643; the surrounding buildings and gardens took longer."
+    },
+    {
+     "year": 1653,
+     "label": "c. 1653 CE",
+     "type": "construction",
+     "approx": true,
+     "title": "Whole complex finished",
+     "text": "The mosque, guest house, gateway and gardens are completed (about 22 years in total)."
+    },
+    {
+     "year": 1903,
+     "label": "early 1900s",
+     "type": "restoration",
+     "approx": true,
+     "title": "Major restoration under Lord Curzon",
+     "text": "Repairs and garden restoration were carried out in the early 1900s while Curzon was Viceroy of India."
+    },
+    {
+     "year": 1983,
+     "label": "1983 CE",
+     "type": "recognition",
+     "title": "UNESCO World Heritage Site",
+     "text": "Inscribed on the World Heritage List."
+    },
+    {
+     "year": 1996,
+     "label": "1996 CE",
+     "type": "restoration",
+     "title": "Pollution order for the Taj Trapezium Zone",
+     "text": "India’s Supreme Court ordered industries near the monument to switch to cleaner fuel or move, to reduce air pollution."
+    }
+   ]
+  },
+  "qutub-minar": {
+   "then": "Begun in the late 12th century and extended by later rulers into a five-storey tower covered in carved inscriptions.",
+   "now": "A UNESCO World Heritage Site in the Qutb complex at Mehrauli, with several centuries of repairs visible in its upper storeys.",
+   "events": [
+    {
+     "year": 1193,
+     "label": "c. 1193-1199 CE",
+     "type": "construction",
+     "approx": true,
+     "title": "Construction begins under Qutb ud-Din Aibak",
+     "text": "Sources disagree on the start date (between about 1192 and 1199), so treat it as approximate."
+    },
+    {
+     "year": 1220,
+     "label": "c. 1220 CE",
+     "type": "construction",
+     "approx": true,
+     "title": "Upper storeys added by Iltutmish",
+     "text": "Aibak’s successor Iltutmish is credited with completing the upper storeys."
+    },
+    {
+     "year": 1369,
+     "label": "c. 1369 CE",
+     "type": "restoration",
+     "approx": true,
+     "title": "Repairs after lightning damage",
+     "text": "Firoz Shah Tughlaq repaired the top after lightning damage and rebuilt the upper storeys using marble as well as sandstone."
+    },
+    {
+     "year": 1828,
+     "label": "c. 1828 CE",
+     "type": "restoration",
+     "approx": true,
+     "title": "British-era repairs",
+     "text": "After earthquake damage in the early 1800s, an engineer officer, Major Robert Smith, repaired the tower."
+    },
+    {
+     "year": 1993,
+     "label": "1993 CE",
+     "type": "recognition",
+     "title": "UNESCO World Heritage Site",
+     "text": "Inscribed on the World Heritage List."
+    }
+   ]
+  },
+  "red-fort": {
+   "then": "Shah Jahan’s palace-fortress of Shahjahanabad, finished in 1648, with marble halls, gardens and a long red sandstone wall.",
+   "now": "A UNESCO World Heritage Site and the place where the Prime Minister raises the flag on Independence Day.",
+   "events": [
+    {
+     "year": 1638,
+     "label": "1638 CE",
+     "type": "construction",
+     "title": "Construction begins",
+     "text": "Shah Jahan starts building his new capital’s fort-palace beside the Yamuna."
+    },
+    {
+     "year": 1648,
+     "label": "1648 CE",
+     "type": "construction",
+     "title": "Fort completed",
+     "text": "The Red Fort is completed after about ten years of work."
+    },
+    {
+     "year": 1739,
+     "label": "1739 CE",
+     "type": "event",
+     "title": "Nader Shah’s invasion of Delhi",
+     "text": "The Persian ruler Nader Shah sacked Delhi and carried away treasures, including the Peacock Throne."
+    },
+    {
+     "year": 1857,
+     "label": "1857 CE",
+     "type": "transformation",
+     "title": "British take control after the 1857 rebellion",
+     "text": "The fort became a British military garrison and many palace structures were altered or removed."
+    },
+    {
+     "year": 1947,
+     "label": "1947 CE",
+     "type": "event",
+     "title": "Independence Day tradition begins",
+     "text": "From 1947 the Prime Minister of India raises the national flag at the Red Fort on Independence Day."
+    },
+    {
+     "year": 2007,
+     "label": "2007 CE",
+     "type": "recognition",
+     "title": "UNESCO World Heritage Site",
+     "text": "Inscribed as the Red Fort Complex."
+    }
+   ]
+  },
+  "konark-sun-temple": {
+   "then": "Built in the 13th century as a colossal stone chariot of the Sun god, with a tall main tower and a porch (jagamohana).",
+   "now": "The main tower is lost and the porch survives; the site is UNESCO-listed and protected.",
+   "events": [
+    {
+     "year": 1250,
+     "label": "c. 13th century CE",
+     "type": "construction",
+     "approx": true,
+     "title": "Built under Narasimhadeva I",
+     "text": "The temple was built by King Narasimhadeva I of the Eastern Ganga dynasty. The exact years are not certain."
+    },
+    {
+     "year": 1903,
+     "label": "early 1900s",
+     "type": "restoration",
+     "approx": true,
+     "title": "Porch stabilised",
+     "text": "In the early 1900s the interior of the jagamohana was filled with sand to stabilise it. Conservation choices at the site are still discussed."
+    },
+    {
+     "year": 1984,
+     "label": "1984 CE",
+     "type": "recognition",
+     "title": "UNESCO World Heritage Site",
+     "text": "Inscribed on the World Heritage List."
+    }
+   ]
+  },
+  "great-pyramid": {
+   "then": "Originally covered in smooth, pale limestone casing and about 146.6 m tall.",
+   "now": "The casing is mostly gone and the pyramid is a little shorter, at roughly 138 m.",
+   "events": [
+    {
+     "year": -2560,
+     "label": "c. 2560 BCE",
+     "type": "construction",
+     "approx": true,
+     "title": "Built for Pharaoh Khufu",
+     "text": "The Great Pyramid was built in Egypt’s Fourth Dynasty as a tomb for Khufu."
+    },
+    {
+     "year": 1300,
+     "label": "Middle Ages",
+     "type": "transformation",
+     "approx": true,
+     "title": "Casing stones removed",
+     "text": "Much of the outer limestone casing was taken away over the centuries and reused for building in Cairo."
+    },
+    {
+     "year": 1979,
+     "label": "1979 CE",
+     "type": "recognition",
+     "title": "UNESCO World Heritage Site",
+     "text": "Inscribed with the pyramid fields from Giza to Dahshur."
+    }
+   ]
+  },
+  "great-sphinx": {
+   "then": "Carved from the bedrock of the Giza plateau and often attributed to the reign of Khafre.",
+   "now": "Weathered limestone, nose missing, cleared of the sand that long buried its body.",
+   "events": [
+    {
+     "year": -2500,
+     "label": "c. 2500 BCE",
+     "type": "construction",
+     "approx": true,
+     "title": "Carved from the bedrock",
+     "text": "Usually attributed to the reign of Pharaoh Khafre in the Old Kingdom."
+    },
+    {
+     "year": 1817,
+     "label": "c. 1817 CE",
+     "type": "restoration",
+     "approx": true,
+     "title": "Early excavation",
+     "text": "Giovanni Battista Caviglia partly cleared sand from the Sphinx’s chest."
+    },
+    {
+     "year": 1925,
+     "label": "1925-1936 CE",
+     "type": "restoration",
+     "title": "Sand cleared and repairs made",
+     "text": "Émile Baraize led a clearance of the sand and repairs to the body."
+    },
+    {
+     "year": 1979,
+     "label": "1979 CE",
+     "type": "recognition",
+     "title": "UNESCO World Heritage Site",
+     "text": "Inscribed with the Giza pyramid fields."
+    }
+   ]
+  },
+  "luxor-temple": {
+   "then": "Founded under Amenhotep III and extended by Ramesses II; linked to Karnak by an avenue of sphinxes.",
+   "now": "Partly built over by a mosque in its first court and lit at night; the avenue of sphinxes has been reopened.",
+   "events": [
+    {
+     "year": -1400,
+     "label": "c. 1400 BCE",
+     "type": "construction",
+     "approx": true,
+     "title": "Founded under Amenhotep III",
+     "text": "The temple was dedicated to Amun, Mut and Khonsu."
+    },
+    {
+     "year": -1250,
+     "label": "c. 13th century BCE",
+     "type": "construction",
+     "approx": true,
+     "title": "Extended by Ramesses II",
+     "text": "Ramesses II added a pylon and a court at the temple’s front."
+    },
+    {
+     "year": 1979,
+     "label": "1979 CE",
+     "type": "recognition",
+     "title": "UNESCO World Heritage Site",
+     "text": "Inscribed as part of Ancient Thebes with its Necropolis."
+    },
+    {
+     "year": 2021,
+     "label": "2021 CE",
+     "type": "restoration",
+     "title": "Avenue of Sphinxes reopened",
+     "text": "The restored avenue linking Luxor Temple with Karnak was opened to the public in November 2021."
+    }
+   ]
+  },
+  "abu-simbel": {
+   "then": "Two temples cut into a cliff beside the Nile, carved for Ramesses II.",
+   "now": "The whole complex stands on higher ground, rebuilt block by block after the move of the 1960s.",
+   "events": [
+    {
+     "year": -1264,
+     "label": "c. 1264 BCE",
+     "type": "construction",
+     "approx": true,
+     "title": "Temples carved for Ramesses II",
+     "text": "Construction took roughly two decades."
+    },
+    {
+     "year": 1964,
+     "label": "1964-1968 CE",
+     "type": "transformation",
+     "title": "Complex moved to higher ground",
+     "text": "To save it from the waters of Lake Nasser, the temples were cut into blocks and rebuilt on a higher site."
+    },
+    {
+     "year": 1979,
+     "label": "1979 CE",
+     "type": "recognition",
+     "title": "UNESCO World Heritage Site",
+     "text": "Inscribed as part of the Nubian Monuments."
+    }
+   ]
+  },
+  "colosseum": {
+   "then": "A four-storey amphitheatre with a wooden arena floor, tunnels below and a canvas awning for shade.",
+   "now": "A partly ruined ring: much of the outer wall is gone, and the underground passages are exposed.",
+   "events": [
+    {
+     "year": 72,
+     "label": "c. 70-72 CE",
+     "type": "construction",
+     "approx": true,
+     "title": "Construction begins under Vespasian",
+     "text": "The Flavian dynasty built the Colosseum on the site of a former palace garden."
+    },
+    {
+     "year": 80,
+     "label": "80 CE",
+     "type": "construction",
+     "title": "Opened under Titus",
+     "text": "Opened with games lasting many days."
+    },
+    {
+     "year": 90,
+     "label": "late 1st century CE",
+     "type": "construction",
+     "approx": true,
+     "title": "Completed under Domitian",
+     "text": "Domitian is credited with the upper level and the tunnels beneath the arena."
+    },
+    {
+     "year": 1349,
+     "label": "1349 CE",
+     "type": "transformation",
+     "title": "Earthquake topples the outer wall",
+     "text": "A major earthquake brought down much of the outer south wall; later stone was reused in other buildings."
+    },
+    {
+     "year": 1980,
+     "label": "1980 CE",
+     "type": "recognition",
+     "title": "UNESCO World Heritage Site",
+     "text": "Inscribed as part of the Historic Centre of Rome."
+    },
+    {
+     "year": 2015,
+     "label": "c. 2013-2016 CE",
+     "type": "restoration",
+     "approx": true,
+     "title": "Façade cleaning and repair",
+     "text": "A privately sponsored restoration cleaned and repaired the outer arcades."
+    }
+   ]
+  },
+  "pantheon": {
+   "then": "Rebuilt under Hadrian around 126 CE as a temple to all the gods, with its great concrete dome.",
+   "now": "Still standing and in use as a church since 609 CE, one of the best-preserved ancient Roman buildings.",
+   "events": [
+    {
+     "year": -26,
+     "label": "27-25 BCE",
+     "type": "construction",
+     "title": "First temple built under Marcus Agrippa",
+     "text": "The first Pantheon was built by Agrippa. The portico inscription still names him."
+    },
+    {
+     "year": 126,
+     "label": "c. 126 CE",
+     "type": "construction",
+     "approx": true,
+     "title": "Rebuilt under Hadrian",
+     "text": "The present building, with its 43.3 m dome, dates to Hadrian’s reign."
+    },
+    {
+     "year": 609,
+     "label": "609 CE",
+     "type": "transformation",
+     "title": "Became a Christian church",
+     "text": "Given to Pope Boniface IV and consecrated as a church, which helped it survive."
+    },
+    {
+     "year": 1980,
+     "label": "1980 CE",
+     "type": "recognition",
+     "title": "UNESCO World Heritage Site",
+     "text": "Inscribed as part of the Historic Centre of Rome."
+    }
+   ]
+  },
+  "roman-forum": {
+   "then": "The crowded civic heart of ancient Rome, ringed by temples, basilicas and monuments.",
+   "now": "An archaeological area of ruins and standing columns, excavated mainly since the 19th century.",
+   "events": [
+    {
+     "year": -600,
+     "label": "c. 6th century BCE",
+     "type": "construction",
+     "approx": true,
+     "title": "Valley becomes the civic centre",
+     "text": "Traditionally the area was drained and paved to become Rome’s public centre. Traditional dates are approximate."
+    },
+    {
+     "year": -44,
+     "label": "44 BCE",
+     "type": "event",
+     "title": "Funeral of Julius Caesar",
+     "text": "Caesar’s funeral was held in the Forum after his assassination."
+    },
+    {
+     "year": -29,
+     "label": "29 BCE",
+     "type": "construction",
+     "title": "Temple of the deified Julius dedicated",
+     "text": "Octavian dedicated a temple to Caesar at the Forum’s eastern end."
+    },
+    {
+     "year": 1500,
+     "label": "Middle Ages onward",
+     "type": "transformation",
+     "approx": true,
+     "title": "Decline and reuse",
+     "text": "The Forum fell out of use, was partly buried and its stone reused. It was even used for grazing cattle."
+    },
+    {
+     "year": 1850,
+     "label": "19th century CE onward",
+     "type": "restoration",
+     "approx": true,
+     "title": "Excavations",
+     "text": "Systematic excavations uncovered much of the ancient pavement and buildings."
+    },
+    {
+     "year": 1980,
+     "label": "1980 CE",
+     "type": "recognition",
+     "title": "UNESCO World Heritage Site",
+     "text": "Inscribed as part of the Historic Centre of Rome."
+    }
+   ]
+  },
+  "arch-of-constantine": {
+   "then": "Dedicated in 315 CE, decorated with reliefs taken from earlier imperial monuments.",
+   "now": "Still stands beside the Colosseum, the largest surviving Roman triumphal arch.",
+   "events": [
+    {
+     "year": 312,
+     "label": "312 CE",
+     "type": "event",
+     "title": "Battle of the Milvian Bridge",
+     "text": "Constantine defeats Maxentius, the victory the arch celebrates."
+    },
+    {
+     "year": 315,
+     "label": "315 CE",
+     "type": "construction",
+     "title": "Arch dedicated",
+     "text": "Dedicated by the Senate. It reuses sculpture from earlier monuments of Trajan, Hadrian and Marcus Aurelius."
+    },
+    {
+     "year": 1980,
+     "label": "1980 CE",
+     "type": "recognition",
+     "title": "UNESCO World Heritage Site",
+     "text": "Inscribed as part of the Historic Centre of Rome."
+    }
+   ]
+  }
+ },
+ "personalities": [
+  {
+   "id": "shah-jahan",
+   "name": "Shah Jahan",
+   "era": "Mughal emperor, ruled 1628-1658",
+   "slug": "taj-mahal",
+   "facts": [
+    "Shah Jahan was the Mughal emperor from 1628 to 1658.",
+    "He commissioned the Taj Mahal in memory of his wife Mumtaz Mahal, who died in 1631.",
+    "He built the Red Fort as the palace-fortress of his new capital, Shahjahanabad (1638-1648).",
+    "In 1658 his son Aurangzeb took the throne, and Shah Jahan spent his last years confined at Agra Fort; he died in 1666."
+   ]
+  },
+  {
+   "id": "qutb-ud-din-aibak",
+   "name": "Qutb ud-Din Aibak",
+   "era": "First ruler of the Delhi Sultanate, ruled 1206-1210",
+   "slug": "qutub-minar",
+   "facts": [
+    "Qutb ud-Din Aibak became the first ruler of the Delhi Sultanate in 1206 and ruled until 1210.",
+    "He began the construction of the Qutub Minar; his successor Iltutmish is credited with completing the upper storeys.",
+    "The Qutub Minar is 72.5 m tall and has five storeys."
+   ]
+  },
+  {
+   "id": "ramesses-ii",
+   "name": "Ramesses II",
+   "era": "Pharaoh, reigned c. 1279-1213 BCE",
+   "slug": "abu-simbel",
+   "facts": [
+    "Ramesses II was a pharaoh of Egypt’s 19th Dynasty, reigning for about 66 years (c. 1279-1213 BCE).",
+    "He built the rock-cut temples at Abu Simbel, guarded by four colossal statues of himself.",
+    "He extended Luxor Temple, adding a pylon and a court.",
+    "He fought the Hittites at Kadesh (c. 1274 BCE) and later signed a peace treaty with them."
+   ]
+  },
+  {
+   "id": "julius-caesar",
+   "name": "Julius Caesar",
+   "era": "Roman general and dictator, died 44 BCE",
+   "slug": "roman-forum",
+   "facts": [
+    "Julius Caesar was a Roman general and statesman who became dictator of Rome.",
+    "He crossed the Rubicon river in 49 BCE, starting a civil war.",
+    "He was assassinated on the Ides of March (15 March) in 44 BCE.",
+    "His funeral was held in the Roman Forum, and a temple to the deified Julius was later dedicated there (29 BCE)."
+   ]
+  },
+  {
+   "id": "hadrian",
+   "name": "Hadrian",
+   "era": "Roman emperor, ruled 117-138 CE",
+   "slug": "pantheon",
+   "facts": [
+    "Hadrian was Roman emperor from 117 to 138 CE.",
+    "The Pantheon was rebuilt during his reign, around 126 CE.",
+    "The Pantheon’s dome is 43.3 m across and the largest unreinforced concrete dome in the world.",
+    "Hadrian travelled widely across the empire, and Hadrian’s Wall in Britain was begun during his reign."
+   ]
+  },
+  {
+   "id": "constantine",
+   "name": "Constantine I",
+   "era": "Roman emperor, ruled 306-337 CE",
+   "slug": "arch-of-constantine",
+   "facts": [
+    "Constantine I was Roman emperor from 306 to 337 CE.",
+    "He defeated Maxentius at the Battle of the Milvian Bridge in 312 CE.",
+    "The Arch of Constantine was dedicated in 315 CE to celebrate that victory.",
+    "The arch reuses sculpture from earlier monuments of Trajan, Hadrian and Marcus Aurelius.",
+    "He founded the new capital of Constantinople in 330 CE."
+   ]
+  }
+ ]
+}

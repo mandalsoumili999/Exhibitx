@@ -1,0 +1,23 @@
+{
+  "name": "exhibitx",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ExhibitX Professional Edition: AI-powered heritage and AR museum (React + Vite frontend, Node + Express backend)",
+  "author": "Aryan Jaiswal",
+  "license": "Apache-2.0",
+  "scripts": {
+    "install:all": "npm install && npm --prefix my-react-app install && npm --prefix server install",
+    "dev": "concurrently -k -n web,api -c yellow,cyan \"npm:dev:client\" \"npm:dev:server\"",
+    "dev:client": "npm --prefix my-react-app run dev",
+    "dev:server": "npm --prefix server run dev",
+    "build": "npm --prefix my-react-app run build",
+    "preview": "npm --prefix my-react-app run preview",
+    "start": "npm --prefix server run start",
+    "lint": "npm --prefix my-react-app run lint",
+    "test": "npm --prefix my-react-app run test && npm --prefix server run test",
+    "knowledge": "npm --prefix server run knowledge"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  }
+}

@@ -1,0 +1,338 @@
+[
+ {
+  "id": "taj-1",
+  "slug": "taj-mahal",
+  "region": "India",
+  "q": "Who commissioned the Taj Mahal?",
+  "options": [
+   "Akbar",
+   "Shah Jahan",
+   "Aurangzeb",
+   "Humayun"
+  ],
+  "answer": 1,
+  "explain": "Emperor Shah Jahan commissioned it in memory of his wife Mumtaz Mahal."
+ },
+ {
+  "id": "taj-2",
+  "slug": "taj-mahal",
+  "region": "India",
+  "q": "On the banks of which river does the Taj Mahal stand?",
+  "options": [
+   "Ganga",
+   "Yamuna",
+   "Narmada",
+   "Godavari"
+  ],
+  "answer": 1,
+  "explain": "The Taj Mahal is in Agra on the banks of the Yamuna."
+ },
+ {
+  "id": "qutub-1",
+  "slug": "qutub-minar",
+  "region": "India",
+  "q": "Qutub Minar is the world’s tallest minaret built of what?",
+  "options": [
+   "Marble",
+   "Granite",
+   "Brick",
+   "Limestone"
+  ],
+  "answer": 2,
+  "explain": "It is the tallest brick minaret in the world, 72.5 m high."
+ },
+ {
+  "id": "qutub-2",
+  "slug": "qutub-minar",
+  "region": "India",
+  "q": "Who began building the Qutub Minar?",
+  "options": [
+   "Qutb ud-Din Aibak",
+   "Shah Jahan",
+   "Ashoka",
+   "Babur"
+  ],
+  "answer": 0,
+  "explain": "Qutb ud-Din Aibak began it, and his successors completed it."
+ },
+ {
+  "id": "fort-1",
+  "slug": "red-fort",
+  "region": "India",
+  "q": "Which emperor built the Red Fort?",
+  "options": [
+   "Akbar",
+   "Jahangir",
+   "Shah Jahan",
+   "Humayun"
+  ],
+  "answer": 2,
+  "explain": "Shah Jahan built it as the palace-fortress of his capital, Shahjahanabad."
+ },
+ {
+  "id": "fort-2",
+  "slug": "red-fort",
+  "region": "India",
+  "q": "What is the Red Fort mainly built from?",
+  "options": [
+   "Red sandstone",
+   "White marble",
+   "Brick only",
+   "Granite"
+  ],
+  "answer": 0,
+  "explain": "Its walls are red sandstone, which gives the fort its name."
+ },
+ {
+  "id": "konark-1",
+  "slug": "konark-sun-temple",
+  "region": "India",
+  "q": "The Konark Sun Temple is designed as the chariot of which deity?",
+  "options": [
+   "Shiva",
+   "Vishnu",
+   "Surya",
+   "Indra"
+  ],
+  "answer": 2,
+  "explain": "It is shaped as the chariot of Surya, the Sun god."
+ },
+ {
+  "id": "konark-2",
+  "slug": "konark-sun-temple",
+  "region": "India",
+  "q": "How many carved stone wheels does the temple have?",
+  "options": [
+   "12",
+   "24",
+   "36",
+   "48"
+  ],
+  "answer": 1,
+  "explain": "The temple has 24 intricately carved wheels."
+ },
+ {
+  "id": "pyr-1",
+  "slug": "great-pyramid",
+  "region": "Egypt",
+  "q": "For which pharaoh was the Great Pyramid built?",
+  "options": [
+   "Khafre",
+   "Tutankhamun",
+   "Khufu",
+   "Ramesses II"
+  ],
+  "answer": 2,
+  "explain": "The Great Pyramid was built for Khufu."
+ },
+ {
+  "id": "pyr-2",
+  "slug": "great-pyramid",
+  "region": "Egypt",
+  "q": "Which of the Seven Wonders of the Ancient World still stands?",
+  "options": [
+   "Colossus of Rhodes",
+   "Hanging Gardens",
+   "Great Pyramid of Giza",
+   "Lighthouse of Alexandria"
+  ],
+  "answer": 2,
+  "explain": "The Great Pyramid is the only one still standing."
+ },
+ {
+  "id": "sph-1",
+  "slug": "great-sphinx",
+  "region": "Egypt",
+  "q": "What body and head does the Great Sphinx have?",
+  "options": [
+   "Lion body, human head",
+   "Bull body, human head",
+   "Human body, lion head",
+   "Falcon body, human head"
+  ],
+  "answer": 0,
+  "explain": "It is a lion with a human head."
+ },
+ {
+  "id": "sph-2",
+  "slug": "great-sphinx",
+  "region": "Egypt",
+  "q": "What was the Great Sphinx carved from?",
+  "options": [
+   "Imported marble",
+   "Natural limestone bedrock",
+   "Mud brick",
+   "Granite blocks"
+  ],
+  "answer": 1,
+  "explain": "It was carved from the natural limestone bedrock of the Giza plateau."
+ },
+ {
+  "id": "lux-1",
+  "slug": "luxor-temple",
+  "region": "Egypt",
+  "q": "Luxor Temple was dedicated to which gods?",
+  "options": [
+   "Ra, Isis and Osiris",
+   "Amun, Mut and Khonsu",
+   "Horus, Seth and Anubis",
+   "Ptah, Sekhmet and Nefertem"
+  ],
+  "answer": 1,
+  "explain": "It was dedicated to the Theban triad Amun, Mut and Khonsu."
+ },
+ {
+  "id": "lux-2",
+  "slug": "luxor-temple",
+  "region": "Egypt",
+  "q": "What once linked Luxor Temple to Karnak?",
+  "options": [
+   "A canal",
+   "An avenue of sphinxes",
+   "A wall",
+   "A bridge"
+  ],
+  "answer": 1,
+  "explain": "An avenue of sphinxes connected the two temples."
+ },
+ {
+  "id": "abu-1",
+  "slug": "abu-simbel",
+  "region": "Egypt",
+  "q": "Whose colossal statues guard the temples of Abu Simbel?",
+  "options": [
+   "Khufu",
+   "Akhenaten",
+   "Ramesses II",
+   "Thutmose III"
+  ],
+  "answer": 2,
+  "explain": "Four colossal statues of Ramesses II sit at the entrance."
+ },
+ {
+  "id": "abu-2",
+  "slug": "abu-simbel",
+  "region": "Egypt",
+  "q": "Why was Abu Simbel moved in the 1960s?",
+  "options": [
+   "An earthquake",
+   "Rising waters of Lake Nasser",
+   "To build a road",
+   "A war"
+  ],
+  "answer": 1,
+  "explain": "It was cut apart and moved to higher ground to save it from Lake Nasser."
+ },
+ {
+  "id": "col-1",
+  "slug": "colosseum",
+  "region": "Rome",
+  "q": "Which emperor began the Colosseum?",
+  "options": [
+   "Augustus",
+   "Vespasian",
+   "Nero",
+   "Trajan"
+  ],
+  "answer": 1,
+  "explain": "Vespasian began it, and his son Titus opened it in 80 CE."
+ },
+ {
+  "id": "col-2",
+  "slug": "colosseum",
+  "region": "Rome",
+  "q": "Roughly how many spectators could the Colosseum hold?",
+  "options": [
+   "5,000",
+   "15,000",
+   "50,000",
+   "150,000"
+  ],
+  "answer": 2,
+  "explain": "It is usually said to have held around 50,000 people."
+ },
+ {
+  "id": "pan-1",
+  "slug": "pantheon",
+  "region": "Rome",
+  "q": "The Pantheon’s dome is the largest unreinforced dome of what material?",
+  "options": [
+   "Concrete",
+   "Marble",
+   "Brick",
+   "Stone blocks"
+  ],
+  "answer": 0,
+  "explain": "It is the largest unreinforced concrete dome in the world."
+ },
+ {
+  "id": "pan-2",
+  "slug": "pantheon",
+  "region": "Rome",
+  "q": "What lights the inside of the Pantheon?",
+  "options": [
+   "Large windows",
+   "A central opening called the oculus",
+   "Torches only",
+   "Glass tiles"
+  ],
+  "answer": 1,
+  "explain": "A single open oculus at the top of the dome lights the interior."
+ },
+ {
+  "id": "for-1",
+  "slug": "roman-forum",
+  "region": "Rome",
+  "q": "The Roman Forum was the centre of what in ancient Rome?",
+  "options": [
+   "Public life",
+   "Farming",
+   "Shipbuilding",
+   "Mining"
+  ],
+  "answer": 0,
+  "explain": "Citizens gathered for elections, trials, ceremonies and processions."
+ },
+ {
+  "id": "for-2",
+  "slug": "roman-forum",
+  "region": "Rome",
+  "q": "Which road ran through the Roman Forum?",
+  "options": [
+   "Appian Way",
+   "Via Sacra",
+   "Silk Road",
+   "Via Aurelia"
+  ],
+  "answer": 1,
+  "explain": "The Via Sacra (Sacred Way) ran through the Forum."
+ },
+ {
+  "id": "arc-1",
+  "slug": "arch-of-constantine",
+  "region": "Rome",
+  "q": "Which victory does the Arch of Constantine celebrate?",
+  "options": [
+   "Battle of Actium",
+   "Battle of Milvian Bridge",
+   "Battle of Zama",
+   "Battle of Cannae"
+  ],
+  "answer": 1,
+  "explain": "It celebrates Constantine’s victory over Maxentius in 312 CE."
+ },
+ {
+  "id": "arc-2",
+  "slug": "arch-of-constantine",
+  "region": "Rome",
+  "q": "In which year was the Arch of Constantine dedicated?",
+  "options": [
+   "80 CE",
+   "126 CE",
+   "315 CE",
+   "476 CE"
+  ],
+  "answer": 2,
+  "explain": "It was dedicated in 315 CE."
+ }
+]
