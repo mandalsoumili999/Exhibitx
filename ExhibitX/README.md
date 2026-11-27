@@ -2,7 +2,7 @@
 
 **ExhibitX Professional Edition** is an interactive digital museum. Visitors explore monuments from India, Egypt and Rome in 3D and augmented reality, ask an AI guide, listen to narration in English and Hindi, follow a QR treasure hunt, take quizzes and collect stamps in a heritage passport.
 
-Developed by **Aryan Jaiswal**. Built on the open-source ExhibitX AR museum project (Apache License 2.0, see `NOTICE` and `CHANGES.md`).
+ Built on the open-source ExhibitX AR museum project (Apache License 2.0, see `NOTICE` and `CHANGES.md`).
 
 ```
 Frontend  React 19 + Vite + React Router        -> deploy on Vercel
